@@ -1,12 +1,16 @@
+import os
+import tempfile
 from pathlib import Path
 from typing import List, Tuple
 
 import numpy as np
 import pandas as pd
 
-DATA_FILE = Path("data/russia-investigation.csv")
-CLEANED_FILE = Path("data/russia-investigation-cleaned.csv")
-REPORT_FILE = Path("data/cleaning_report.txt")
+BASE_DIR = Path(__file__).resolve().parent
+DATA_FILE = BASE_DIR / "data" / "russia-investigation.csv"
+_WRITABLE_DATA_DIR = Path(tempfile.gettempdir()) / "russia_investigation_data" if os.environ.get("VERCEL") else BASE_DIR / "data"
+CLEANED_FILE = _WRITABLE_DATA_DIR / "russia-investigation-cleaned.csv"
+REPORT_FILE = _WRITABLE_DATA_DIR / "cleaning_report.txt"
 
 NAME_COL = "name"
 TYPE_COL = "type"
@@ -233,7 +237,7 @@ def get_summary(filtered: pd.DataFrame) -> dict:
 
 
 def save_filtered_csv(filtered: pd.DataFrame) -> str:
-    output = Path("data/filtered_dashboard_data.csv")
-    output.parent.mkdir(exist_ok=True)
+    output = _WRITABLE_DATA_DIR / "filtered_dashboard_data.csv"
+    output.parent.mkdir(parents=True, exist_ok=True)
     filtered.to_csv(output, index=False)
     return str(output)
