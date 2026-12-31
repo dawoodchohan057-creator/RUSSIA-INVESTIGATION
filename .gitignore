@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment Variables, Credentials & API Keys
+.env
+.env.*
+*.pem
+*.key
+*credentials*.json
+*secrets*.json
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Gradio
+flagged/
+gradio_cached_examples/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Vercel
+.vercel

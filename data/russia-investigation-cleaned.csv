@@ -1,0 +1,195 @@
+investigation,investigation_start,investigation_end,investigation_days,name,indictment_days,type,cp_date,cp_days,overturned,pardoned,american,president,era,duration_group,sequence
+watergate,1973-05-19,1977-06-19,1492,James W. McCord,-246.0,conviction,1973-01-30,-109.0,False,False,True,Richard Nixon,1970s,Short,1
+watergate,1973-05-19,1977-06-19,1492,Bernard L. Barker,-246.0,conviction,1973-01-15,-124.0,False,False,True,Richard Nixon,1970s,Short,2
+watergate,1973-05-19,1977-06-19,1492,Bernard L. Barker,292.0,conviction,1974-07-12,419.0,True,False,True,Richard Nixon,1970s,Short,3
+watergate,1973-05-19,1977-06-19,1492,Eugenio R. Martinez,-246.0,guilty-plea,1973-01-15,-124.0,False,True,True,Richard Nixon,1970s,Short,4
+watergate,1973-05-19,1977-06-19,1492,Eugenio R. Martinez,292.0,conviction,1974-07-12,419.0,True,False,True,Richard Nixon,1970s,Short,5
+watergate,1973-05-19,1977-06-19,1492,Frank A. Sturgis,-246.0,guilty-plea,1973-01-15,-124.0,False,False,True,Richard Nixon,1970s,Short,6
+watergate,1973-05-19,1977-06-19,1492,Virgilio R. Gonzalez,-246.0,guilty-plea,1973-01-15,-124.0,False,False,True,Richard Nixon,1970s,Short,7
+watergate,1973-05-19,1977-06-19,1492,G. Gordon Liddy,-246.0,conviction,1973-01-30,-109.0,False,False,True,Richard Nixon,1970s,Short,8
+watergate,1973-05-19,1977-06-19,1492,G. Gordon Liddy,292.0,conviction,1974-07-12,419.0,False,False,True,Richard Nixon,1970s,Short,9
+watergate,1973-05-19,1977-06-19,1492,E. Howard Hunt,-246.0,guilty-plea,1973-01-11,-128.0,False,False,True,Richard Nixon,1970s,Short,10
+watergate,1973-05-19,1977-06-19,1492,Robert C. Mardian,286.0,conviction,1975-01-01,592.0,True,False,True,Richard Nixon,1970s,Short,11
+watergate,1973-05-19,1977-06-19,1492,Maurice H. Stans,-9.0,indictment,,545.0,False,False,True,Richard Nixon,1970s,Short,12
+watergate,1973-05-19,1977-06-19,1492,Maurice H. Stans,662.0,guilty-plea,1975-03-12,662.0,False,False,True,Richard Nixon,1970s,Short,13
+watergate,1973-05-19,1977-06-19,1492,Robert L. Vesco,-9.0,indictment,,545.0,False,False,True,Richard Nixon,1970s,Short,14
+watergate,1973-05-19,1977-06-19,1492,Harry L. Sears,-9.0,indictment,,545.0,False,False,True,Richard Nixon,1970s,Short,15
+watergate,1973-05-19,1977-06-19,1492,George Hearing,-15.0,guilty-plea,1973-05-11,-8.0,False,False,True,Richard Nixon,1970s,Short,16
+watergate,1973-05-19,1977-06-19,1492,John N. Mitchell,286.0,conviction,1975-01-01,592.0,False,False,True,Richard Nixon,1970s,Short,17
+watergate,1973-05-19,1977-06-19,1492,Frederick LaRue,39.0,guilty-plea,1973-06-28,40.0,False,False,True,Richard Nixon,1970s,Short,18
+watergate,1973-05-19,1977-06-19,1492,Jeb Magruder,89.0,guilty-plea,1973-08-16,89.0,False,False,True,Richard Nixon,1970s,Short,19
+watergate,1973-05-19,1977-06-19,1492,Donald Segretti,135.0,guilty-plea,1973-10-01,135.0,False,False,True,Richard Nixon,1970s,Short,20
+watergate,1973-05-19,1977-06-19,1492,Egil Krogh,145.0,guilty-plea,1973-11-30,195.0,False,False,True,Richard Nixon,1970s,Short,21
+watergate,1973-05-19,1977-06-19,1492,Harry Heltzer,151.0,guilty-plea,1973-10-17,151.0,False,False,True,Richard Nixon,1970s,Short,22
+watergate,1973-05-19,1977-06-19,1492,Russell DeYoung,151.0,guilty-plea,1973-10-17,151.0,False,False,True,Richard Nixon,1970s,Short,23
+watergate,1973-05-19,1977-06-19,1492,John W. Dean III,153.0,guilty-plea,1973-10-19,153.0,False,False,True,Richard Nixon,1970s,Short,24
+watergate,1973-05-19,1977-06-19,1492,Dwayne O. Andreas,153.0,indictment,,545.0,False,False,True,Richard Nixon,1970s,Short,25
+watergate,1973-05-19,1977-06-19,1492,Harding L. Lawrence,178.0,guilty-plea,1973-11-13,178.0,False,False,True,Richard Nixon,1970s,Short,26
+watergate,1973-05-19,1977-06-19,1492,"Claude C. Wild, Jr.",178.0,guilty-plea,1973-11-13,545.0,False,False,True,Richard Nixon,1970s,Short,27
+watergate,1973-05-19,1977-06-19,1492,Orin E. Atkins,178.0,guilty-plea,1973-11-13,545.0,False,False,True,Richard Nixon,1970s,Short,28
+watergate,1973-05-19,1977-06-19,1492,Dwight Chapin,194.0,conviction,1974-04-05,321.0,False,False,True,Richard Nixon,1970s,Short,29
+watergate,1973-05-19,1977-06-19,1492,William W. Keeler,199.0,guilty-plea,1973-12-04,199.0,False,False,True,Richard Nixon,1970s,Short,30
+watergate,1973-05-19,1977-06-19,1492,H. Everett Olson,214.0,guilty-plea,1973-12-19,214.0,False,False,True,Richard Nixon,1970s,Short,31
+watergate,1973-05-19,1977-06-19,1492,Herbert Porter,247.0,guilty-plea,1974-01-28,254.0,False,False,True,Richard Nixon,1970s,Short,32
+watergate,1973-05-19,1977-06-19,1492,Jake Jacobsen,278.0,guilty-plea,1974-08-07,545.0,False,False,True,Richard Nixon,1970s,Short,33
+watergate,1973-05-19,1977-06-19,1492,Herbert Kalmbach,282.0,guilty-plea,1974-02-25,282.0,False,False,True,Richard Nixon,1970s,Short,34
+watergate,1973-05-19,1977-06-19,1492,Charles Colson,286.0,guilty-plea,1974-06-03,380.0,False,False,True,Richard Nixon,1970s,Short,35
+watergate,1973-05-19,1977-06-19,1492,H.R. Haldeman,286.0,conviction,1975-01-01,592.0,False,False,True,Richard Nixon,1970s,Short,36
+watergate,1973-05-19,1977-06-19,1492,John D. Ehrlichman,286.0,conviction,1975-01-01,592.0,False,False,True,Richard Nixon,1970s,Short,37
+watergate,1973-05-19,1977-06-19,1492,Gordon C. Strachan,286.0,indictment,,545.0,False,False,True,Richard Nixon,1970s,Short,38
+watergate,1973-05-19,1977-06-19,1492,Kenneth W. Parkinson,286.0,indictment,,545.0,False,False,True,Richard Nixon,1970s,Short,39
+watergate,1973-05-19,1977-06-19,1492,Felipe De Diego,292.0,indictment,,545.0,False,False,True,Richard Nixon,1970s,Short,40
+watergate,1973-05-19,1977-06-19,1492,Ray Dubrowin,292.0,guilty-plea,1974-03-07,292.0,False,False,True,Richard Nixon,1970s,Short,41
+watergate,1973-05-19,1977-06-19,1492,Ed Reinecke,319.0,conviction,1974-07-27,434.0,True,False,True,Richard Nixon,1970s,Short,42
+watergate,1973-05-19,1977-06-19,1492,George M. Steinbrenner,321.0,guilty-plea,1974-08-23,461.0,False,True,True,Richard Nixon,1970s,Short,43
+watergate,1973-05-19,1977-06-19,1492,John H. Melcher,327.0,guilty-plea,1974-04-11,327.0,False,False,True,Richard Nixon,1970s,Short,44
+watergate,1973-05-19,1977-06-19,1492,Richard Kleindienst,362.0,guilty-plea,1974-05-16,362.0,False,False,True,Richard Nixon,1970s,Short,45
+watergate,1973-05-19,1977-06-19,1492,James Allen,347.0,guilty-plea,1974-05-01,347.0,False,False,True,Richard Nixon,1970s,Short,46
+watergate,1973-05-19,1977-06-19,1492,Thomas V. Jones,347.0,guilty-plea,1974-05-01,347.0,False,False,True,Richard Nixon,1970s,Short,47
+watergate,1973-05-19,1977-06-19,1492,Richard L. Allison,363.0,guilty-plea,1974-05-17,363.0,False,False,True,Richard Nixon,1970s,Short,48
+watergate,1973-05-19,1977-06-19,1492,Francis X. Carroll,374.0,guilty-plea,1974-05-28,374.0,False,False,True,Richard Nixon,1970s,Short,49
+watergate,1973-05-19,1977-06-19,1492,David L. Parr,430.0,guilty-plea,1974-07-23,430.0,False,True,True,Richard Nixon,1970s,Short,50
+watergate,1973-05-19,1977-06-19,1492,John B. Connally,436.0,indictment,,545.0,False,False,True,Richard Nixon,1970s,Short,51
+watergate,1973-05-19,1977-06-19,1492,Harold Nelson,438.0,guilty-plea,1974-07-31,438.0,False,True,True,Richard Nixon,1970s,Short,52
+watergate,1973-05-19,1977-06-19,1492,Norman Sherman,450.0,guilty-plea,1974-08-12,450.0,False,False,True,Richard Nixon,1970s,Short,53
+watergate,1973-05-19,1977-06-19,1492,John Valentine,450.0,guilty-plea,1974-08-12,450.0,False,False,True,Richard Nixon,1970s,Short,54
+watergate,1973-05-19,1977-06-19,1492,"William Lyles, Sr.",486.0,guilty-plea,1974-09-17,486.0,False,False,True,Richard Nixon,1970s,Short,55
+watergate,1973-05-19,1977-06-19,1492,Raymond Abendroth,522.0,guilty-plea,1974-10-23,522.0,False,False,True,Richard Nixon,1970s,Short,56
+watergate,1973-05-19,1977-06-19,1492,Edward Morgan,538.0,guilty-plea,1974-11-08,538.0,False,False,True,Richard Nixon,1970s,Short,57
+watergate,1973-05-19,1977-06-19,1492,Jack A. Gleason,545.0,guilty-plea,1974-11-15,545.0,False,False,True,Richard Nixon,1970s,Short,58
+watergate,1973-05-19,1977-06-19,1492,Charles N. Huseman,563.0,guilty-plea,1974-12-03,563.0,False,False,True,Richard Nixon,1970s,Short,59
+watergate,1973-05-19,1977-06-19,1492,Tim M. Babcock,570.0,guilty-plea,1974-12-10,570.0,False,False,True,Richard Nixon,1970s,Short,60
+watergate,1973-05-19,1977-06-19,1492,Harry Dent,571.0,guilty-plea,1974-12-11,571.0,False,False,True,Richard Nixon,1970s,Short,61
+watergate,1973-05-19,1977-06-19,1492,Stuart Russell,579.0,indictment,1975-07-11,783.0,True,False,True,Richard Nixon,1970s,Short,62
+watergate,1973-05-19,1977-06-19,1492,Jack Chestnut,583.0,conviction,1975-05-08,719.0,False,False,True,Richard Nixon,1970s,Short,63
+watergate,1973-05-19,1977-06-19,1492,Harry Ratrie,619.0,conviction,1975-01-28,619.0,False,False,True,Richard Nixon,1970s,Short,64
+watergate,1973-05-19,1977-06-19,1492,"Augustus Robbins, III",619.0,conviction,1975-01-28,619.0,False,False,True,Richard Nixon,1970s,Short,65
+watergate,1973-05-19,1977-06-19,1492,Wendell Wyatt,753.0,conviction,1975-06-11,753.0,False,False,True,Richard Nixon,1970s,Short,66
+watergate,1973-05-19,1977-06-19,1492,Frank DeMarco,641.0,indictment,,545.0,False,False,True,Richard Nixon,1970s,Short,67
+watergate,1973-05-19,1977-06-19,1492,Ralph Newman,641.0,conviction,1975-11-12,892.0,False,False,True,Richard Nixon,1970s,Short,68
+watergate,1973-05-19,1977-06-19,1493,Armand Hammer,865.0,guilty-plea,1976-03-04,865.0,False,True,True,Richard Nixon,1970s,Medium,69
+watergate,1973-05-19,1977-06-19,1492,James R. Jones,985.0,guilty-plea,1976-01-29,985.0,False,False,True,Richard Nixon,1970s,Short,70
+watergate,1973-05-19,1977-06-19,1494,William C. Viglia,1112.0,guilty-plea,1976-07-02,1140.0,False,False,True,Richard Nixon,1970s,Medium,71
+watergate,1973-05-19,1977-06-19,1492,W. Marvin Watson,1223.0,guilty-plea,1976-09-23,1223.0,False,False,True,Richard Nixon,1970s,Short,72
+hamilton-jordan,1979-11-29,1980-05-28,181,Bernard L. Barker,422.0,guilty-plea,,545.0,False,False,True,Jimmy Carter,1970s,Short,73
+tim-kraft,1980-09-09,1982-01-15,493,Bernard L. Barker,422.0,guilty-plea,,545.0,False,False,True,Jimmy Carter,1970s,Short,74
+raymond-donovan,1981-12-29,1982-06-25,178,Bernard L. Barker,422.0,guilty-plea,,545.0,False,False,True,Ronald Reagan,1980s,Short,75
+edwin-meese,1984-04-02,1984-09-20,171,Bernard L. Barker,422.0,guilty-plea,,545.0,False,False,True,Ronald Reagan,1980s,Short,76
+ted-olson,1986-04-23,1989-03-14,1056,Bernard L. Barker,422.0,guilty-plea,,545.0,False,False,True,Ronald Reagan,1980s,Short,77
+deaver,1986-05-29,1989-08-16,1175,Michael Deaver,293.0,conviction,1987-12-16,566.0,False,False,True,Ronald Reagan,1980s,Short,78
+sealed-investigation-reagan,1986-12-19,1987-12-18,364,Bernard L. Barker,422.0,guilty-plea,,545.0,False,False,True,Ronald Reagan,1980s,Short,79
+iran-contra,1986-12-19,1993-08-03,2419,Carl R. Channell,131.0,guilty-plea,1987-04-29,131.0,False,False,True,Ronald Reagan,1980s,Long,80
+iran-contra,1986-12-19,1993-08-03,2419,Richard Miller,138.0,guilty-plea,1987-05-06,138.0,False,False,True,Ronald Reagan,1980s,Long,81
+iran-contra,1986-12-19,1993-08-03,2419,Robert McFarlane,448.0,guilty-plea,1988-03-11,448.0,False,True,True,Ronald Reagan,1980s,Long,82
+iran-contra,1986-12-19,1993-08-03,2419,Oliver North,453.0,conviction,1989-05-04,867.0,True,False,True,Ronald Reagan,1980s,Long,83
+iran-contra,1986-12-19,1993-08-03,2419,John Poindexter,453.0,conviction,1990-04-07,1205.0,True,False,True,Ronald Reagan,1980s,Long,84
+iran-contra,1986-12-19,1993-08-03,2419,Richard Secord,453.0,guilty-plea,1989-11-08,1055.0,False,False,True,Ronald Reagan,1980s,Long,85
+iran-contra,1986-12-19,1993-08-03,2419,Albert Hakim,453.0,guilty-plea,1989-11-21,1068.0,False,False,True,Ronald Reagan,1980s,Long,86
+iran-contra,1986-12-19,1993-08-03,2419,Joseph Fernandez,549.0,indictment,,545.0,False,False,True,Ronald Reagan,1980s,Long,87
+iran-contra,1986-12-19,1993-08-03,2419,Thomas G. Clines,1161.0,conviction,1990-09-18,1369.0,False,False,True,Ronald Reagan,1980s,Long,88
+iran-contra,1986-12-19,1993-08-03,2419,Alan G. Fiers,1663.0,guilty-plea,1991-07-10,1664.0,False,True,True,Ronald Reagan,1980s,Long,89
+iran-contra,1986-12-19,1993-08-03,2419,Clair E. George,1722.0,conviction,1992-12-10,2183.0,False,True,True,Ronald Reagan,1980s,Long,90
+iran-contra,1986-12-19,1993-08-03,2419,Elliott Abrams,1753.0,guilty-plea,1991-10-07,1753.0,False,True,True,Ronald Reagan,1980s,Long,91
+iran-contra,1986-12-19,1993-08-03,2419,Duane Clarridge,1803.0,indictment,,545.0,False,True,True,Ronald Reagan,1980s,Long,92
+iran-contra,1986-12-19,1993-08-03,2419,Caspar Weinberger,2006.0,indictment,,545.0,False,True,True,Ronald Reagan,1980s,Long,93
+wedtech,1987-02-02,1988-07-08,522,Lyn Nofziger,166.0,conviction,1988-02-11,374.0,True,False,True,Ronald Reagan,1980s,Short,94
+sealed-investigation-hwbush-1,1991-04-19,1992-07-15,453,Bernard L. Barker,422.0,guilty-plea,,545.0,False,False,True,George H.W. Bush,1990s,Short,95
+pierce,1990-03-01,1998-10-27,3162,Leonard Briscoe,468.0,conviction,1993-01-05,1041.0,False,False,True,George H.W. Bush,1990s,Long,96
+pierce,1990-03-01,1998-10-27,3162,Maurice Steier,468.0,conviction,1993-01-05,1041.0,False,False,True,George H.W. Bush,1990s,Long,97
+pierce,1990-03-01,1998-10-27,3162,Samuel P. Singletary,651.0,guilty-plea,1992-02-20,721.0,False,False,True,George H.W. Bush,1990s,Long,98
+pierce,1990-03-01,1998-10-27,3162,Lance H. Wilson,684.0,conviction,1993-01-05,1041.0,True,False,True,George H.W. Bush,1990s,Long,99
+pierce,1990-03-01,1998-10-27,3162,Victor R. Cruse,754.0,indictment,,545.0,False,False,True,George H.W. Bush,1990s,Long,100
+pierce,1990-03-01,1998-10-27,3162,Deborah Gore Dean,789.0,conviction,1993-10-26,1335.0,False,False,True,George H.W. Bush,1990s,Long,101
+pierce,1990-03-01,1998-10-27,3162,Thomas Demery,831.0,guilty-plea,1993-06-17,1204.0,False,False,True,George H.W. Bush,1990s,Long,102
+pierce,1990-03-01,1998-10-27,3162,Phillip McCafferty,831.0,indictment,,545.0,False,False,True,George H.W. Bush,1990s,Long,103
+pierce,1990-03-01,1998-10-27,3162,Elaine Richardson,903.0,guilty-plea,1992-11-20,995.0,False,False,True,George H.W. Bush,1990s,Long,104
+pierce,1990-03-01,1998-10-27,3162,Silvio J. DeBartolomeis,959.0,guilty-plea,1992-10-15,959.0,False,False,True,George H.W. Bush,1990s,Long,105
+pierce,1990-03-01,1998-10-27,3162,Philip D. Winn,1076.0,guilty-plea,1993-02-09,1076.0,False,True,True,George H.W. Bush,1990s,Long,106
+pierce,1990-03-01,1998-10-27,3162,Robert B. Olsen,1167.0,guilty-plea,1993-05-12,1168.0,False,False,True,George H.W. Bush,1990s,Long,107
+pierce,1990-03-01,1998-10-27,3162,Joseph A. Straus,1245.0,guilty-plea,1994-04-15,1506.0,False,False,True,George H.W. Bush,1990s,Long,108
+pierce,1990-03-01,1998-10-27,3162,J. Michael Queenan,1336.0,conviction,1994-06-23,1575.0,False,False,True,George H.W. Bush,1990s,Long,109
+pierce,1990-03-01,1998-10-27,3162,Ronald L. Mahon,1336.0,conviction,1994-06-23,1575.0,False,False,True,George H.W. Bush,1990s,Long,110
+pierce,1990-03-01,1998-10-27,3162,Carlos A. Figueroa,1357.0,guilty-plea,1994-08-14,1627.0,False,False,True,George H.W. Bush,1990s,Long,111
+pierce,1990-03-01,1998-10-27,3162,Catalina Vasquez Villalpando,1449.0,guilty-plea,1994-02-17,1449.0,False,False,True,George H.W. Bush,1990s,Long,112
+pierce,1990-03-01,1998-10-27,3162,James G. Watt,1819.0,guilty-plea,1996-01-02,2133.0,False,False,True,George H.W. Bush,1990s,Long,113
+sealed-investigation-hwbush-2,1991-04-19,1992-07-15,453,Bernard L. Barker,422.0,guilty-plea,,545.0,False,False,True,George H.W. Bush,1990s,Short,114
+bush-clinton-passport,1992-12-14,1995-11-30,1081,Bernard L. Barker,422.0,guilty-plea,,545.0,False,False,True,Bill Clinton,1990s,Short,115
+whitewater,1994-08-05,2002-03-06,2770,David L. Hale,-316.0,guilty-plea,1994-03-22,-136.0,False,False,True,Bill Clinton,1990s,Long,116
+whitewater,1994-08-05,2002-03-06,2770,Charles Matthews,-316.0,guilty-plea,1994-06-23,-43.0,False,False,True,Bill Clinton,1990s,Long,117
+whitewater,1994-08-05,2002-03-06,2770,Eugene Fitzhugh,-316.0,guilty-plea,1994-06-23,-43.0,False,False,True,Bill Clinton,1990s,Long,118
+whitewater,1994-08-05,2002-03-06,2770,Robert W. Palmer,123.0,guilty-plea,1994-12-05,122.0,False,False,True,Bill Clinton,1990s,Long,119
+whitewater,1994-08-05,2002-03-06,2770,Webster L. Hubbell,123.0,guilty-plea,1994-12-06,123.0,False,True,True,Bill Clinton,1990s,Long,120
+whitewater,1994-08-05,2002-03-06,2770,Neal T. Ainley,208.0,guilty-plea,1995-05-02,270.0,False,False,True,Bill Clinton,1990s,Long,121
+whitewater,1994-08-05,2002-03-06,2770,Christopher Wade,228.0,guilty-plea,1995-03-21,228.0,False,True,True,Bill Clinton,1990s,Long,122
+whitewater,1994-08-05,2002-03-06,2770,Jim Guy Tucker,307.0,conviction,1996-05-26,660.0,False,False,True,Bill Clinton,1990s,Long,123
+whitewater,1994-08-05,2002-03-06,2770,John Haley,307.0,guilty-plea,1998-02-20,1295.0,False,False,True,Bill Clinton,1990s,Long,124
+whitewater,1994-08-05,2002-03-06,2770,Stephen A. Smith,307.0,guilty-plea,1995-06-08,307.0,False,True,True,Bill Clinton,1990s,Long,125
+whitewater,1994-08-05,2002-03-06,2770,William J. Marks Sr.,307.0,guilty-plea,1997-08-28,1119.0,False,False,True,Bill Clinton,1990s,Long,126
+whitewater,1994-08-05,2002-03-06,2770,Larry Kuca,342.0,guilty-plea,1995-07-13,342.0,False,False,True,Bill Clinton,1990s,Long,127
+whitewater,1994-08-05,2002-03-06,2770,James McDougal,377.0,conviction,1996-05-26,660.0,False,False,True,Bill Clinton,1990s,Long,128
+whitewater,1994-08-05,2002-03-06,2770,Susan McDougal,377.0,conviction,1996-05-26,660.0,False,True,True,Bill Clinton,1990s,Long,129
+whitewater,1994-08-05,2002-03-06,2770,Herbert Branscum,565.0,indictment,,545.0,False,False,True,Bill Clinton,1990s,Long,130
+whitewater,1994-08-05,2002-03-06,2770,Robert Hill,565.0,indictment,,545.0,False,False,True,Bill Clinton,1990s,Long,131
+whitewater,1994-08-05,2002-03-06,2770,Suzanna Hubbell,1364.0,indictment,,545.0,False,False,True,Bill Clinton,1990s,Long,132
+whitewater,1994-08-05,2002-03-06,2770,Michael C. Schaufele,1364.0,indictment,,545.0,False,False,True,Bill Clinton,1990s,Long,133
+whitewater,1994-08-05,2002-03-06,2770,Charles C. Owen,1364.0,indictment,,545.0,False,False,True,Bill Clinton,1990s,Long,134
+whitewater,1994-08-05,2002-03-06,2770,Julie Hiatt Steele,1616.0,indictment,,545.0,False,False,True,Bill Clinton,1990s,Long,135
+espy,1994-09-09,2001-01-30,2335,James Lake,409.0,guilty-plea,1995-10-23,409.0,False,True,True,Bill Clinton,1990s,Medium,136
+espy,1994-09-09,2001-01-30,2335,"Brooke Keith Mitchell, Sr",622.0,guilty-plea,1996-11-13,796.0,False,True,True,Bill Clinton,1990s,Medium,137
+espy,1994-09-09,2001-01-30,2335,"Brooke Keith Mitchell, Jr",622.0,indictment,,545.0,False,False,True,Bill Clinton,1990s,Medium,138
+espy,1994-09-09,2001-01-30,2335,Gary Black,630.0,indictment,,545.0,False,False,True,Bill Clinton,1990s,Medium,139
+espy,1994-09-09,2001-01-30,2335,Alverez Ferrouillet,670.0,conviction,1996-12-20,833.0,False,True,True,Bill Clinton,1990s,Medium,140
+espy,1994-09-09,2001-01-30,2335,"Henry Espy, Jr.",670.0,indictment,,545.0,False,False,True,Bill Clinton,1990s,Medium,141
+espy,1994-09-09,2001-01-30,2335,John Hemmingson,698.0,conviction,1996-12-19,832.0,False,True,True,Bill Clinton,1990s,Medium,142
+espy,1994-09-09,2001-01-30,2335,Jack L. Williams,740.0,conviction,1998-06-26,1386.0,False,True,True,Bill Clinton,1990s,Medium,143
+espy,1994-09-09,2001-01-30,2335,Richard Douglas,769.0,guilty-plea,1998-03-16,1284.0,False,True,True,Bill Clinton,1990s,Medium,144
+espy,1994-09-09,2001-01-30,2335,"Norris Faust, Jr.",803.0,indictment,,545.0,False,False,True,Bill Clinton,1990s,Medium,145
+espy,1994-09-09,2001-01-30,2335,Ronald H. Blackley,957.0,conviction,1997-12-01,1179.0,False,False,True,Bill Clinton,1990s,Medium,146
+espy,1994-09-09,2001-01-30,2335,Mike Espy,1083.0,indictment,,545.0,False,False,True,Bill Clinton,1990s,Medium,147
+espy,1994-09-09,2001-01-30,2335,Archibald Schaffer,1225.0,conviction,1998-06-26,1386.0,False,True,True,Bill Clinton,1990s,Medium,148
+cisneros,1995-05-24,2004-08-31,3387,Linda (Medlar) Jones,843.0,guilty-plea,1998-01-15,967.0,False,True,True,Bill Clinton,1990s,Long,149
+cisneros,1995-05-24,2004-08-31,3387,Patsy Wooten,843.0,guilty-plea,1998-01-15,967.0,False,False,True,Bill Clinton,1990s,Long,150
+cisneros,1995-05-24,2004-08-31,3387,Allen Wooten,843.0,guilty-plea,1998-01-15,967.0,False,False,True,Bill Clinton,1990s,Long,151
+cisneros,1995-05-24,2004-08-31,3387,Henry Cisneros,932.0,guilty-plea,1999-09-07,1567.0,False,True,True,Bill Clinton,1990s,Long,152
+cisneros,1995-05-24,2004-08-31,3387,Sylvia Arce-Garcia,932.0,indictment,,545.0,False,False,True,Bill Clinton,1990s,Long,153
+cisneros,1995-05-24,2004-08-31,3387,John D. Rosales,932.0,indictment,,545.0,False,False,True,Bill Clinton,1990s,Long,154
+ron-brown,1995-07-06,1996-11-14,497,Bernard L. Barker,422.0,guilty-plea,,545.0,False,False,True,Bill Clinton,1990s,Short,155
+eli-segal,1996-11-27,1997-08-21,267,Bernard L. Barker,422.0,guilty-plea,,545.0,False,False,True,Bill Clinton,1990s,Short,156
+bruce-babbitt,1998-03-19,1999-12-30,651,Bernard L. Barker,422.0,guilty-plea,,545.0,False,False,True,Bill Clinton,1990s,Short,157
+herman,1998-05-26,2000-04-07,682,Abdul Rahman,631.0,indictment,,545.0,False,False,False,Bill Clinton,1990s,Short,158
+waco,1999-09-09,2000-04-22,226,Bernard L. Barker,422.0,guilty-plea,,545.0,False,False,True,Bill Clinton,1990s,Short,159
+plame,2003-12-31,2007-03-06,1161,"I. Lewis ""Scooter"" Libby",1161.0,conviction,2007-03-06,1161.0,False,True,True,George W. Bush,2000s,Short,160
+russia,2017-05-17,,659,George Papadopolous,141.0,guilty-plea,2017-10-05,141.0,False,False,True,Donald Trump,2010s,Short,161
+russia,2017-05-17,,659,Paul Manafort,166.0,conviction,2018-08-21,461.0,False,False,True,Donald Trump,2010s,Short,162
+russia,2017-05-17,,659,Rick Gates,166.0,guilty-plea,2018-02-23,282.0,False,False,True,Donald Trump,2010s,Short,163
+russia,2017-05-17,,659,Michael Flynn,198.0,guilty-plea,2017-12-01,198.0,False,False,True,Donald Trump,2010s,Short,164
+russia,2017-05-17,,659,Russian national 1,275.0,indictment,,545.0,False,False,False,Donald Trump,2010s,Short,165
+russia,2017-05-17,,659,Russian national 2,275.0,indictment,,545.0,False,False,False,Donald Trump,2010s,Short,166
+russia,2017-05-17,,659,Russian national 3,275.0,indictment,,545.0,False,False,False,Donald Trump,2010s,Short,167
+russia,2017-05-17,,659,Russian national 4,275.0,indictment,,545.0,False,False,False,Donald Trump,2010s,Short,168
+russia,2017-05-17,,659,Russian national 5,275.0,indictment,,545.0,False,False,False,Donald Trump,2010s,Short,169
+russia,2017-05-17,,659,Russian national 6,275.0,indictment,,545.0,False,False,False,Donald Trump,2010s,Short,170
+russia,2017-05-17,,659,Russian national 7,275.0,indictment,,545.0,False,False,False,Donald Trump,2010s,Short,171
+russia,2017-05-17,,659,Russian national 8,275.0,indictment,,545.0,False,False,False,Donald Trump,2010s,Short,172
+russia,2017-05-17,,659,Russian national 9,275.0,indictment,,545.0,False,False,False,Donald Trump,2010s,Short,173
+russia,2017-05-17,,659,Russian national 10,275.0,indictment,,545.0,False,False,False,Donald Trump,2010s,Short,174
+russia,2017-05-17,,659,Russian national 11,275.0,indictment,,545.0,False,False,False,Donald Trump,2010s,Short,175
+russia,2017-05-17,,659,Russian national 12,275.0,indictment,,545.0,False,False,False,Donald Trump,2010s,Short,176
+russia,2017-05-17,,659,Russian national 13,275.0,indictment,,545.0,False,False,False,Donald Trump,2010s,Short,177
+russia,2017-05-17,,659,Richard Pinedo,266.0,guilty-plea,2018-02-12,271.0,False,False,True,Donald Trump,2010s,Short,178
+russia,2017-05-17,,659,Alex Van Der Zwaan,275.0,guilty-plea,2018-02-20,279.0,False,False,True,Donald Trump,2010s,Short,179
+russia,2017-05-17,,659,Konstantin Kilimnik,387.0,indictment,,545.0,False,False,False,Donald Trump,2010s,Short,180
+russia,2017-05-17,,659,Russian national 14,422.0,indictment,,545.0,False,False,False,Donald Trump,2010s,Short,181
+russia,2017-05-17,,659,Russian national 15,422.0,indictment,,545.0,False,False,False,Donald Trump,2010s,Short,182
+russia,2017-05-17,,659,Russian national 16,422.0,indictment,,545.0,False,False,False,Donald Trump,2010s,Short,183
+russia,2017-05-17,,659,Russian national 17,422.0,indictment,,545.0,False,False,False,Donald Trump,2010s,Short,184
+russia,2017-05-17,,659,Russian national 18,422.0,indictment,,545.0,False,False,False,Donald Trump,2010s,Short,185
+russia,2017-05-17,,659,Russian national 19,422.0,indictment,,545.0,False,False,False,Donald Trump,2010s,Short,186
+russia,2017-05-17,,659,Russian national 20,422.0,indictment,,545.0,False,False,False,Donald Trump,2010s,Short,187
+russia,2017-05-17,,659,Russian national 21,422.0,indictment,,545.0,False,False,False,Donald Trump,2010s,Short,188
+russia,2017-05-17,,659,Russian national 22,422.0,indictment,,545.0,False,False,False,Donald Trump,2010s,Short,189
+russia,2017-05-17,,659,Russian national 23,422.0,indictment,,545.0,False,False,False,Donald Trump,2010s,Short,190
+russia,2017-05-17,,659,Russian national 24,422.0,indictment,,545.0,False,False,False,Donald Trump,2010s,Short,191
+russia,2017-05-17,,659,Russian national 25,422.0,indictment,,545.0,False,False,False,Donald Trump,2010s,Short,192
+russia,2017-05-17,,659,Michael Cohen,561.0,guilty-plea,2018-11-29,561.0,False,False,True,Donald Trump,2010s,Short,193
+russia,2017-05-17,,659,Roger Stone,618.0,indictment,,545.0,False,False,True,Donald Trump,2010s,Short,194

@@ -1,0 +1,29 @@
+DATA CLEANING REPORT
+====================
+Dataset file used exactly as required: data/russia-investigation.csv
+
+Rows before cleaning: 194
+Rows after cleaning: 194
+
+Columns before cleaning: 13
+Columns after cleaning: 16
+
+Missing values before cleaning: 212
+Missing values after cleaning: 102
+
+Duplicate rows before cleaning: 0
+Duplicate rows after cleaning: 0
+
+Cleaning and preprocessing steps:
+1. Loaded the raw, uncleaned CSV dataset from data/russia-investigation.csv.
+2. Standardized column names (lowercase, underscores).
+3. Cleaned text values (stripped whitespace, replaced nan strings with NaN).
+4. Removed duplicate rows.
+5. Parsed date columns: investigation_start, investigation_end, cp_date.
+6. Converted numeric columns: investigation_days, indictment_days, cp_days.
+7. Standardized boolean columns: overturned, pardoned, american.
+8. Filled missing numeric values with the median.
+9. Filled missing text values with the mode.
+10. Filled missing boolean values with False.
+11. Added engineered features: era, duration_group, sequence.
+12. Saved cleaned data as data/russia-investigation-cleaned.csv.
